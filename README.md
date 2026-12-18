@@ -2,6 +2,10 @@
 
 A Windows companion and landscape Android browser display for Star Citizen vehicle telemetry.
 
+## AI development notice
+
+This project was developed with AI assistance using OpenAI Codex. The code may contain errors and should be reviewed and tested before use.
+
 ## Run on Windows
 
 Open the portable executable in `release`. It starts in **Demo simulation** so you can see the instruments immediately.
