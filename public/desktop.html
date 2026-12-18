@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SC Ground Instruments</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"></head>
+<body class="desktop">
+<header class="app-header"><div class="brand-mark">◈</div><div><div class="eyebrow">STAR CITIZEN COMPANION</div><h1>Ground Instruments</h1></div><div class="header-tag">DESKTOP CONSOLE <span> / 01</span></div></header>
+<div class="workspace">
+<aside class="settings">
+  <div class="section-title"><span>01</span> Data source</div>
+  <label>Telemetry source<select id="mode"><option value="demo">Demo simulation</option><option value="live">Star Citizen live</option></select></label>
+  <div class="connection"><i id="connectionDot"></i><span id="connectionText">Starting</span></div>
+  <p id="vehicleHint" class="muted" hidden>The stream is active. Enter a vehicle's driver seat to check for vehicle readings.</p>
+  <label class="passphrase">Game telemetry passphrase<input id="passphrase" type="password" autocomplete="off" placeholder="If required"><small>Kept for this session only.</small></label>
+  <div class="section-title"><span>02</span> Speedometer</div>
+  <label>Display units<select id="unit"><option>km/h</option><option>mph</option><option>m/s</option></select></label>
+  <label>Maximum dial speed <span id="maxUnit">km/h</span><input id="maxSpeed" type="number" min="10" max="3000" step="10"></label>
+  <label>Speed warning <span id="warnUnit">km/h</span><input id="warningSpeed" type="number" min="0" max="3000" step="5"><small>Set to 0 to disable.</small></label>
+  <label>Game speed unit<select id="rawUnit"><option>m/s</option><option>km/h</option><option>mph</option></select><small>Assumed raw unit. Verify against the in-game speed.</small></label>
+  <div class="section-title"><span>03</span> Display</div>
+  <label class="check"><input id="showFuel" type="checkbox"> Show fuel dials</label>
+  <button id="reset" class="secondary">Restore defaults</button>
+</aside>
+<main class="preview-area">
+  <div class="preview-heading"><div><div class="eyebrow">LIVE OUTPUT</div><h2>Instrument preview</h2></div><button id="openDisplay">Open display ↗</button></div>
+  <div id="dashboard" class="dashboard"></div>
+  <section class="device-panel"><div class="eyebrow">MOBILE DISPLAY</div><h2>Connect your Android device</h2><p>Open one of these addresses on your phone or tablet on the same Wi-Fi network. Rotate to landscape for the full cluster.</p><div id="addresses"></div><p class="muted">The display updates when you change settings here. Keep this companion running.</p></section>
+  <section class="device-panel compact"><div class="eyebrow">READOUT NOTES</div><p>Fuel and warning indicators depend on what the game reports. A dash means the value is unavailable. The demo uses simulated readings.</p></section>
+</main></div>
+<script src="/dashboard.js"></script><script src="/desktop.js"></script></body></html>
