@@ -35,6 +35,7 @@ The display receives readings and settings from the PC. Adjust the maximum dial 
 - Hull condition ring, master mode and status icons inside the hull dial
 - Lights, power and engine indicators, plus reported cooling, proximity, sensor and thruster warnings
 - Vehicle name, heading, ambient temperature and local time
+- >Check preview.png for reference
 
 Dim icons are inactive or unavailable. A dash indicates a missing reading. The demo uses simulated values and occasionally activates a cooling warning to show the indicator style.
 
